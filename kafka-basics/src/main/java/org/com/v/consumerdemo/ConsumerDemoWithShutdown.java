@@ -32,7 +32,7 @@ public class ConsumerDemoWithShutdown {
 
         //set producer properties
 
-//        to serialize data using kafka provided serializer before sending to kafka
+        // to serialize data using kafka provided serializer before sending to kafka
         properties.setProperty("key.serializer", StringSerializer.class.getName());
         properties.setProperty("value.serializer",StringSerializer.class.getName());
 
